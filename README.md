@@ -2,6 +2,33 @@
 
 A beginner-friendly Python project that teaches you how to call an API by searching for drug adverse reactions in the openFDA database.
 
+## Files in this projects
+
+ 1. main.py - The core application
+  - Contains your actual code/logic
+  - For Python projects, this is usually the entry point
+  - Name can vary: app.py, script.py, index.js (for JavaScript), etc.
+
+  2. requirements.txt - Project dependencies
+  - Lists all Python packages your code needs
+  - Example: requests, pandas, etc.
+  - Others use: package.json (Node.js), Gemfile (Ruby), go.mod (Go)
+
+  3. README.md - Project documentation
+  - What: Explains what your project does
+  - Why: Helps others (and future you) understand the purpose
+  - How to use: Installation and running instructions
+  - First thing people read on GitHub
+
+  4. .gitignore - Git configuration
+  - Tells Git which files to ignore (don't upload to GitHub)
+  - Prevents uploading: sensitive data, large files, cache folders
+  - Example: .env (passwords), node_modules/, __pycache__/
+
+  5. outputs/ - Results directory
+  - Stores generated files (CSV, text, images, etc.)
+  - Usually ignored by Git (in .gitignore)
+
 ## What This Project Does
 
 This project queries the **openFDA Drug Adverse Event API** to find adverse reactions reported for a specific drug. It:
@@ -236,3 +263,45 @@ Go to your GitHub repository URL in a browser. You should see all your files the
 ## License
 
 This project is public and free to use for educational purposes.
+
+## Addional notes
+
+  How to Know What Files You Need
+
+  It depends on project type:
+
+  Python Project
+
+  project/
+  ├── main.py (or app.py, script.py)
+  ├── requirements.txt (dependencies)
+  ├── README.md (documentation)
+  ├── .gitignore
+  └── outputs/ (optional, for results)
+
+  Web Project (Node.js/JavaScript)
+
+  project/
+  ├── index.js (or app.js)
+  ├── package.json (dependencies & metadata)
+  ├── README.md
+  ├── .gitignore
+  └── src/ (source code folder)
+
+  Data Science Project
+
+  project/
+  ├── notebook.ipynb (Jupyter notebook)
+  ├── data/ (datasets)
+  ├── requirements.txt
+  ├── README.md
+  └── .gitignore
+
+  ---
+  Essential Files (Almost Always)
+
+  1. Code files (main.py, app.js, etc.)
+  2. Dependencies file (requirements.txt, package.json)
+  3. README.md - seriously, always add this
+  4. .gitignore - prevents uploading secrets/garbage
+  5. LICENSE (if open source) - says how people can use your code
